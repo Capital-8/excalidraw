@@ -544,7 +544,11 @@ export type {
   FontFamilyData,
   ShapeActionPredicates,
 } from "./headless";
-export type { ActionName, ActionSource } from "./actions/types";
+export type {
+  ActionName,
+  ActionSource,
+  BuiltinActionName,
+} from "./actions/types";
 
 export { WelcomeScreen };
 export { LiveCollaborationTrigger };
